@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       body{
+        font-size: 25px;
+       }
+       .f {
+            border: 2px solid rebeccapurple;
+            border-radius: 15px;
+            text-align: center;
+            padding: 30px;
+            background-color: rgb(232, 226, 237);
+            height: 50%;
+        }
+        .n{
+            padding-bottom: 15px;
+        }
+        label{
+            display: block;
+            
+        }
+       
+        .b{
+         background-color:  rgb(187, 24, 216);
+         color: white;
+         padding: 6px;
+         border: 1px solid  rgb(187, 24, 216);
+         border-radius: 5px;
+         font-size: 20px;
+        }
+        .b:hover{
+            color: black;
+            background-color: rgb(120, 91, 125);
+        }
+    </style>
+
+</head>
+
+<body>
+    <form class="f">
+        <div class="n">
+            <label>Your Name</label>
+            <input type="text" name="name">
+        </div>
+
+        <div class="n">
+            <label>Your Age</label>
+            <input type="number" name="age">
+        </div>
+        <div class="n">
+            <label>Your Email</label>
+            <input type="email" name="email">
+        </div>
+        <div class="n">
+            <label>Your Phone Number</label>
+            <input type="number" name="number">
+        </div>
+        <input type="submit" class="b" value="submit">
+    </form>
+</body>
+
+</html>
